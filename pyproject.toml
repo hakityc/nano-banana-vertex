@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nano-banana-vertex"
+version = "0.1.0"
+description = "Zero-dependency CLI and Agent Skill to generate PNG images with Nano Banana 3 on Google Cloud Vertex AI using local ADC credentials."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = [
+    "vertex-ai",
+    "gemini",
+    "nano-banana",
+    "gcloud",
+    "adc",
+    "image-generation",
+    "agent-skill",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/hakityc/nano-banana-vertex"
+Repository = "https://github.com/hakityc/nano-banana-vertex"
+Issues = "https://github.com/hakityc/nano-banana-vertex/issues"
+
+[project.scripts]
+nb3 = "nano_banana_vertex.cli:main"
+nano-banana-3 = "nano_banana_vertex.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nano_banana_vertex"]
