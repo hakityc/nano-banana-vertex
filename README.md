@@ -4,6 +4,21 @@
 
 直接复用本机 `gcloud` 的 **Application Default Credentials (ADC)** 消费 Google Cloud / Vertex AI 额度，无需申请或落盘静态 API Key。
 
+## 30 秒速览（直接复制运行）
+
+```bash
+# 1. 免安装直接通过 GitHub 运行（给别人或换电脑用）
+uvx --from git+https://github.com/hakityc/nano-banana-vertex nb3 doctor
+
+# 2. 其他人一键安装为 AI Agent Skill
+npx skills add hakityc/nano-banana-vertex
+
+# 3. 本机日常出图（先用 doctor 检查 gcloud / ADC / 结算 / API）
+nb3 config set --project YOUR_PROJECT_ID
+nb3 doctor --fix
+nb3 gen --prompt "生成一张竖版文化市集海报，暖白纸底，深蓝和砖红双色，标题写‘周末旧物市集’。" --size 3:4 --out market.png
+```
+
 ## 核心特性
 
 * **零第三方依赖**：纯 Python 3.10+ 标准库实现，装好 Python 3 和 `gcloud` 即可直接运行。
