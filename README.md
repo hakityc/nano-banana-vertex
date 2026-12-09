@@ -6,7 +6,7 @@
 
 ## 核心特性
 
-* **零第三方依赖**：纯 Python 3.9+ 标准库实现，装好 Python 3 和 `gcloud` 即可直接运行。
+* **零第三方依赖**：纯 Python 3.10+ 标准库实现，装好 Python 3 和 `gcloud` 即可直接运行。
 * **安全优先**：
   * 运行时通过 `gcloud auth application-default print-access-token --quiet` 临时获取令牌，不落盘密钥；
   * 使用 `add_unredirected_header` 防止重定向泄漏 `Authorization` 与 `x-goog-user-project`；

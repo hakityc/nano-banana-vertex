@@ -4,7 +4,7 @@ This tool consumes **Google Cloud Vertex AI** quota via local **Application Defa
 
 ## Prerequisites
 
-1. **Python 3.9+** and **Google Cloud CLI (`gcloud`)** on `PATH`:
+1. **Python 3.10+** and **Google Cloud CLI (`gcloud`)** on `PATH`:
    * Install guide: https://docs.cloud.google.com/sdk/docs/install
 2. **Target Google Cloud Project** requirements:
    * Linked to an active **Billing Account** (must be linked in Google Cloud Console).

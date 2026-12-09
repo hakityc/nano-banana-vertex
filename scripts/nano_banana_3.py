@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # /// script
-# requires-python = ">=3.9"
+# requires-python = ">=3.10"
 # dependencies = []
 # ///
 """Standalone & Skill-compatible entrypoint for Nano Banana 3 (Vertex AI / ADC).
